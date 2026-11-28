@@ -1,0 +1,23 @@
+schema: '2.0'
+stages:
+  ingest:
+    cmd: python src/ingest.py data/raw data/processed/flux.csv
+    deps:
+    - path: data/raw
+      hash: md5
+      md5: d680922d712309845d4742ad33f5db01.dir
+      size: 2576845
+      nfiles: 45
+    - path: src/ingest.py
+      hash: md5
+      md5: 9dae356b1d28344fbf78ff580a21e02c
+      size: 1998
+    - path: src/opcvm_parser.py
+      hash: md5
+      md5: a285af649b1fe7ac0930886f8acfb15a
+      size: 4626
+    outs:
+    - path: data/processed/flux.csv
+      hash: md5
+      md5: 0deb7f659bf3007ca74c7e6a934f8181
+      size: 38462

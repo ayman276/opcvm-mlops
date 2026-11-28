@@ -1,0 +1,9 @@
+stages:
+  ingest:
+    cmd: python src/ingest.py data/raw data/processed/flux.csv
+    deps:
+      - src/ingest.py
+      - src/opcvm_parser.py
+      - data/raw
+    outs:
+      - data/processed/flux.csv

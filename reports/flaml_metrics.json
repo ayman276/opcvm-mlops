@@ -1,0 +1,59 @@
+{
+  "budgets": {
+    "10": {
+      "val_mae_pct": 2.2545158622733217,
+      "val_mae_mds_mad": 2.1337570970363164,
+      "val_mae_semaines_regulieres": 2.422081411785916,
+      "val_mae_pct__Actions": 0.4053176818663738,
+      "val_mae_pct__Contractuel": 7.023896327028145,
+      "val_mae_pct__Diversifies": 0.08012114076686011,
+      "val_mae_pct__Monetaire": 3.0355673292731558,
+      "val_mae_pct__Obligations_CT": 1.6053953867011521,
+      "val_mae_pct__Obligations_MLT": 1.3767973080042437,
+      "best_estimator": "xgboost",
+      "holdout_mae_flaml": 2.0435369787204096
+    },
+    "30": {
+      "val_mae_pct": 2.2545158622733217,
+      "val_mae_mds_mad": 2.1337570970363164,
+      "val_mae_semaines_regulieres": 2.422081411785916,
+      "val_mae_pct__Actions": 0.4053176818663738,
+      "val_mae_pct__Contractuel": 7.023896327028145,
+      "val_mae_pct__Diversifies": 0.08012114076686011,
+      "val_mae_pct__Monetaire": 3.0355673292731558,
+      "val_mae_pct__Obligations_CT": 1.6053953867011521,
+      "val_mae_pct__Obligations_MLT": 1.3767973080042437,
+      "best_estimator": "xgboost",
+      "holdout_mae_flaml": 2.0435369787204096
+    },
+    "60": {
+      "val_mae_pct": 2.2545158622733217,
+      "val_mae_mds_mad": 2.1337570970363164,
+      "val_mae_semaines_regulieres": 2.422081411785916,
+      "val_mae_pct__Actions": 0.4053176818663738,
+      "val_mae_pct__Contractuel": 7.023896327028145,
+      "val_mae_pct__Diversifies": 0.08012114076686011,
+      "val_mae_pct__Monetaire": 3.0355673292731558,
+      "val_mae_pct__Obligations_CT": 1.6053953867011521,
+      "val_mae_pct__Obligations_MLT": 1.3767973080042437,
+      "best_estimator": "xgboost",
+      "holdout_mae_flaml": 2.0435369787204096
+    },
+    "120": {
+      "val_mae_pct": 2.5711699853373946,
+      "val_mae_mds_mad": 2.159064585670013,
+      "val_mae_semaines_regulieres": 2.410097855495798,
+      "val_mae_pct__Actions": 0.27774700059243657,
+      "val_mae_pct__Contractuel": 8.539983866848608,
+      "val_mae_pct__Diversifies": 0.23546815295984214,
+      "val_mae_pct__Monetaire": 3.5537258230028224,
+      "val_mae_pct__Obligations_CT": 1.7626603651535286,
+      "val_mae_pct__Obligations_MLT": 1.0574347034671299,
+      "best_estimator": "xgboost",
+      "holdout_mae_flaml": 1.7925420662879474
+    }
+  },
+  "meilleur_budget": "10",
+  "val_mae_pct_flaml": 2.2545158622733217,
+  "val_mae_pct_reference_mediane": 2.297267078793658
+}

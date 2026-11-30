@@ -1,0 +1,15 @@
+{
+  "budget": "10",
+  "estimator": "xgboost",
+  "config": {
+    "n_estimators": 4,
+    "max_leaves": 8,
+    "min_child_weight": 0.6783322989214425,
+    "learning_rate": 0.6888569651599667,
+    "subsample": 0.5927430502850227,
+    "colsample_bylevel": 0.7509304332142519,
+    "colsample_bytree": 0.6770825604019629,
+    "reg_alpha": 0.0009765625,
+    "reg_lambda": 21.86361940477479
+  }
+}

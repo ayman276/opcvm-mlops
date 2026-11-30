@@ -1,0 +1,10 @@
+data:
+  flux: data/processed/flux.csv
+  max_jours_periode_lag: 11   # un lien entre deux fichiers n'est "normal" que si <= 11 jours (jours fériés compris)
+split:
+  val_semaines: 8             # semaines juste avant le test : servent à comparer les modèles
+  test_semaines: 8            # dernières semaines : NE PAS regarder avant la décision finale
+seed: 42
+mlflow:
+  tracking_uri: sqlite:///mlflow.db
+  experiment: opcvm-flux

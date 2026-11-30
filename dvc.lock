@@ -90,3 +90,47 @@ stages:
       hash: md5
       md5: 9e143ec5844b467bdf0f2acee4b40636
       size: 2472
+  register:
+    cmd: python src/register_models.py
+    deps:
+    - path: data/processed/flux.csv
+      hash: md5
+      md5: 0deb7f659bf3007ca74c7e6a934f8181
+      size: 38462
+    - path: reports/flaml_best_config.json
+      hash: md5
+      md5: 65fc636947bcd322ee888dbccb0b8bbd
+      size: 401
+    - path: src/features.py
+      hash: md5
+      md5: f531f01dee2d05d14f756521624e2cef
+      size: 2490
+    - path: src/register_models.py
+      hash: md5
+      md5: dcf8ecf6a982af1de51cd31c0858d1da
+      size: 9348
+    params:
+      params.yaml:
+        data:
+          flux: data/processed/flux.csv
+          max_jours_periode_lag: 11
+        flaml:
+          budgets_secondes:
+          - 10
+          - 30
+          - 60
+          - 120
+          holdout_ratio: 0.25
+        gate:
+          min_amelioration_pct: 5
+        registry:
+          nom_modele: opcvm-flux-collecte
+        seed: 42
+        split:
+          val_semaines: 8
+          test_semaines: 8
+    outs:
+    - path: reports/registry_decision.json
+      hash: md5
+      md5: 8364dd56c97a43f000aa7417a9f17521
+      size: 693

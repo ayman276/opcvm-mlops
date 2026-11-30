@@ -1,0 +1,27 @@
+{
+  "seuil_amelioration_pct": 5,
+  "baseline_naive_val_mae_pct": 3.464218341169436,
+  "reference_mediane_val_mae_pct": 2.297267078793658,
+  "candidats": {
+    "ridge": {
+      "val_mae_pct": 2.6460587001035374,
+      "amelioration_vs_mediane_pct": -15.182893818904025,
+      "passe_le_garde_fou": false
+    },
+    "flaml": {
+      "val_mae_pct": 2.2545158622733217,
+      "amelioration_vs_mediane_pct": 1.860959786303378,
+      "passe_le_garde_fou": false
+    }
+  },
+  "production": {
+    "modele": "mediane",
+    "version": 4,
+    "val_mae_pct": 2.297267078793658
+  },
+  "staging": {
+    "modele": "flaml",
+    "version": 6
+  },
+  "rechargement_par_alias_ok": true
+}

@@ -37,3 +37,20 @@ stages:
     outs:
       - reports/flaml_best_config.json:
           cache: false
+  register:
+    cmd: python src/register_models.py
+    deps:
+      - src/register_models.py
+      - src/features.py
+      - data/processed/flux.csv
+      - reports/flaml_best_config.json
+    params:
+      - data
+      - split
+      - seed
+      - flaml
+      - gate
+      - registry
+    metrics:
+      - reports/registry_decision.json:
+          cache: false

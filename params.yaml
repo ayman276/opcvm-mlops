@@ -11,3 +11,7 @@ mlflow:
 flaml:
   budgets_secondes: [10, 30, 60, 120]
   holdout_ratio: 0.25
+gate:
+  min_amelioration_pct: 5     # un candidat ne remplace la référence (médiane) que s'il fait au moins 5 % mieux sur la validation
+registry:
+  nom_modele: opcvm-flux-collecte

@@ -2,3 +2,4 @@
 __pycache__/
 mlflow.db
 mlartifacts/
+reports/flaml_*.log

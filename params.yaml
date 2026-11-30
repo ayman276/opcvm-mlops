@@ -8,3 +8,6 @@ seed: 42
 mlflow:
   tracking_uri: sqlite:///mlflow.db
   experiment: opcvm-flux
+flaml:
+  budgets_secondes: [10, 30, 60, 120]
+  holdout_ratio: 0.25

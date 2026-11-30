@@ -20,3 +20,20 @@ stages:
     metrics:
       - reports/baseline_metrics.json:
           cache: false
+  flaml:
+    cmd: python src/train_flaml.py
+    deps:
+      - src/train_flaml.py
+      - src/features.py
+      - data/processed/flux.csv
+    params:
+      - data
+      - split
+      - seed
+      - flaml
+    metrics:
+      - reports/flaml_metrics.json:
+          cache: false
+    outs:
+      - reports/flaml_best_config.json:
+          cache: false

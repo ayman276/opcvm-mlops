@@ -1,0 +1,21 @@
+{
+  "naive": {
+    "val_mae_pct": 3.464218341169436,
+    "val_mae_mds_mad": 3.6123620446913742,
+    "val_mae_semaines_regulieres": 3.6145137873494053
+  },
+  "mediane": {
+    "val_mae_pct": 2.297267078793658,
+    "val_mae_mds_mad": 2.0724465996597736,
+    "val_mae_semaines_regulieres": 2.4361283589581912
+  },
+  "ridge": {
+    "val_mae_pct": 2.646058700103539,
+    "val_mae_mds_mad": 2.4922317698071055,
+    "val_mae_semaines_regulieres": 2.7030053393484876
+  },
+  "reference_a_battre": {
+    "modele": "mediane",
+    "val_mae_pct": 2.297267078793658
+  }
+}

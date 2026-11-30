@@ -21,3 +21,32 @@ stages:
       hash: md5
       md5: 0deb7f659bf3007ca74c7e6a934f8181
       size: 38462
+  baseline:
+    cmd: python src/train_baseline.py
+    deps:
+    - path: data/processed/flux.csv
+      hash: md5
+      md5: 0deb7f659bf3007ca74c7e6a934f8181
+      size: 38462
+    - path: src/features.py
+      hash: md5
+      md5: f531f01dee2d05d14f756521624e2cef
+      size: 2490
+    - path: src/train_baseline.py
+      hash: md5
+      md5: 7833171f4306a44dd11568291e73185d
+      size: 4499
+    params:
+      params.yaml:
+        data:
+          flux: data/processed/flux.csv
+          max_jours_periode_lag: 11
+        seed: 42
+        split:
+          val_semaines: 8
+          test_semaines: 8
+    outs:
+    - path: reports/baseline_metrics.json
+      hash: md5
+      md5: 585d425517aae2accd9f85b84bcab020
+      size: 576

@@ -54,3 +54,15 @@ stages:
     metrics:
       - reports/registry_decision.json:
           cache: false
+  compare:
+    cmd: python src/compare_models.py
+    deps:
+      - src/compare_models.py
+      - src/prep.py
+      - src/features.py
+      - data/processed/flux.csv
+      - reports/registry_decision.json
+    params: [data, split, seed, comparaison, registry]
+    metrics:
+      - reports/comparison.json:
+          cache: false

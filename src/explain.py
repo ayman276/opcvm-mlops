@@ -100,7 +100,7 @@ for alias, r in roles.items():
         plt.savefig(FIG / f"shap_{alias}.png", dpi=130)
         plt.close()
 
-json.dump(sortie, open("reports/explain.json", "w"), indent=2, ensure_ascii=False)
+json.dump(sortie, open("reports/explain.json", "w", encoding="utf-8"), indent=2)
 
 with mlflow.start_run(run_name="explication", tags={"etape": "explication"}):
     mlflow.log_params({"n_repeats": E["n_repeats"], "base": "validation"})

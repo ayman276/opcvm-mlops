@@ -100,7 +100,7 @@ raison = ("le staging gagne sur le score" + f" et ne perd que sur {axes_perdus} 
 out = {"reference_naive_test_mae_pct": naive, "production": res["production"], "staging": res["staging"],
        "vainqueurs": vainqueurs, "verdict": verdict, "raison": raison}
 Path("reports").mkdir(exist_ok=True)
-json.dump(out, open("reports/comparison.json", "w"), indent=2, ensure_ascii=False)
+json.dump(out, open("reports/comparison.json", "w", encoding="utf-8"), indent=2)
 
 with mlflow.start_run(run_name="comparaison", tags={"etape": "comparaison"}):
     for alias, r in res.items():

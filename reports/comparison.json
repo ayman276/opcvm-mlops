@@ -5,8 +5,8 @@
     "version": 4,
     "test_mae_pct": 2.8952360189115454,
     "test_mae_mds_mad": 2.74126191797675,
-    "latence_mediane_ms": 0.7489500567317009,
-    "latence_p95_ms": 1.1809900286607442,
+    "latence_mediane_ms": 1.384149887599051,
+    "latence_p95_ms": 3.235709958244115,
     "taille_ko": 6.14453125,
     "explicabilite_rang": 1
   },
@@ -15,17 +15,17 @@
     "version": 6,
     "test_mae_pct": 2.7936533059562154,
     "test_mae_mds_mad": 2.5702103723730727,
-    "latence_mediane_ms": 6.4055499387905,
-    "latence_p95_ms": 15.549304964952169,
+    "latence_mediane_ms": 10.121249943040311,
+    "latence_p95_ms": 20.297959889285263,
     "taille_ko": 13.353515625,
     "explicabilite_rang": 3
   },
   "vainqueurs": {
-    "score": "égalité",
+    "score": "\u00e9galit\u00e9",
     "latence": "production",
     "taille": "production",
     "explicabilite": "production"
   },
   "verdict": "GARDER la production",
-  "raison": "le staging ne gagne pas sur le score au-delà de la tolérance"
+  "raison": "le staging ne gagne pas sur le score au-del\u00e0 de la tol\u00e9rance"
 }

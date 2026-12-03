@@ -20,3 +20,6 @@ comparaison:
   tolerance_autres_pct: 10      # idem pour la latence et la taille (bruit de mesure)
   n_appels_latence: 200
   explicabilite: {mediane: 1, ridge: 2, flaml: 3}   # 1 = lisible d'un coup d'oeil ... 3 = boîte noire (SHAP nécessaire)
+explication:
+  n_repeats: 20            # nombre de mélanges par variable pour l'importance par permutation
+  max_lignes_shap: 500     # SHAP sur au plus ce nombre de lignes de validation

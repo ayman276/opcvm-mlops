@@ -66,3 +66,18 @@ stages:
     metrics:
       - reports/comparison.json:
           cache: false
+  explain:
+    cmd: python src/explain.py
+    deps:
+      - src/explain.py
+      - src/prep.py
+      - src/features.py
+      - data/processed/flux.csv
+      - reports/registry_decision.json
+    params: [data, split, seed, explication, registry]
+    outs:
+      - reports/figures:
+          cache: false
+    metrics:
+      - reports/explain.json:
+          cache: false

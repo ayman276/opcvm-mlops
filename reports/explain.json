@@ -1,0 +1,93 @@
+{
+  "base": "validation",
+  "n_lignes": 48,
+  "production": {
+    "modele": "mediane",
+    "version": 4,
+    "val_mae_pct": 2.297267078793658,
+    "permutation": {
+      "cible_t": {
+        "hausse_mae_moy": 0.0,
+        "hausse_mae_std": 0.0
+      },
+      "cible_t-1": {
+        "hausse_mae_moy": 0.0,
+        "hausse_mae_std": 0.0
+      },
+      "cible_t-2": {
+        "hausse_mae_moy": 0.0,
+        "hausse_mae_std": 0.0
+      },
+      "perf_indice_t": {
+        "hausse_mae_moy": 0.0,
+        "hausse_mae_std": 0.0
+      },
+      "part_marche_t": {
+        "hausse_mae_moy": 0.0,
+        "hausse_mae_std": 0.0
+      },
+      "fin_trimestre_suiv": {
+        "hausse_mae_moy": 0.0,
+        "hausse_mae_std": 0.0
+      },
+      "fin_mois_suiv": {
+        "hausse_mae_moy": 0.0,
+        "hausse_mae_std": 0.0
+      },
+      "categorie": {
+        "hausse_mae_moy": 0.01730163166189429,
+        "hausse_mae_std": 0.05672173684756869
+      }
+    },
+    "shap_moyen_abs": null
+  },
+  "staging": {
+    "modele": "flaml",
+    "version": 6,
+    "val_mae_pct": 2.2545158622733217,
+    "permutation": {
+      "cible_t": {
+        "hausse_mae_moy": 0.12614074805298336,
+        "hausse_mae_std": 0.06107288175557044
+      },
+      "cible_t-1": {
+        "hausse_mae_moy": 0.011497856722756494,
+        "hausse_mae_std": 0.1020911428624986
+      },
+      "cible_t-2": {
+        "hausse_mae_moy": 0.20327534669609917,
+        "hausse_mae_std": 0.06289536724447703
+      },
+      "perf_indice_t": {
+        "hausse_mae_moy": -0.019566281583556756,
+        "hausse_mae_std": 0.043073645871714625
+      },
+      "part_marche_t": {
+        "hausse_mae_moy": 0.21080897059667167,
+        "hausse_mae_std": 0.10925477872269874
+      },
+      "fin_trimestre_suiv": {
+        "hausse_mae_moy": 0.0,
+        "hausse_mae_std": 0.0
+      },
+      "fin_mois_suiv": {
+        "hausse_mae_moy": -0.014211623867352797,
+        "hausse_mae_std": 0.012512266912528863
+      },
+      "categorie": {
+        "hausse_mae_moy": 0.1299140896422218,
+        "hausse_mae_std": 0.056860607968904374
+      }
+    },
+    "shap_moyen_abs": {
+      "cible_t": 0.32432660460472107,
+      "cible_t-1": 0.5415157675743103,
+      "cible_t-2": 0.38013625144958496,
+      "perf_indice_t": 0.07525060325860977,
+      "part_marche_t": 0.7126004099845886,
+      "fin_trimestre_suiv": 0.13738970458507538,
+      "fin_mois_suiv": 0.049116458743810654,
+      "categorie": 0.2607896625995636
+    }
+  }
+}

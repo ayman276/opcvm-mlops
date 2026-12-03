@@ -181,3 +181,50 @@ stages:
       hash: md5
       md5: 55af61277ec463e2e6042f0ddb07356d
       size: 919
+  explain:
+    cmd: python src/explain.py
+    deps:
+    - path: data/processed/flux.csv
+      hash: md5
+      md5: 0deb7f659bf3007ca74c7e6a934f8181
+      size: 38462
+    - path: reports/registry_decision.json
+      hash: md5
+      md5: 8364dd56c97a43f000aa7417a9f17521
+      size: 693
+    - path: src/explain.py
+      hash: md5
+      md5: 9f556b561c7a4b4b368dd5842a342913
+      size: 5473
+    - path: src/features.py
+      hash: md5
+      md5: f531f01dee2d05d14f756521624e2cef
+      size: 2490
+    - path: src/prep.py
+      hash: md5
+      md5: a8570f5120db9823a39e65a2a1d7ee04
+      size: 1196
+    params:
+      params.yaml:
+        data:
+          flux: data/processed/flux.csv
+          max_jours_periode_lag: 11
+        explication:
+          n_repeats: 20
+          max_lignes_shap: 500
+        registry:
+          nom_modele: opcvm-flux-collecte
+        seed: 42
+        split:
+          val_semaines: 8
+          test_semaines: 8
+    outs:
+    - path: reports/explain.json
+      hash: md5
+      md5: 7d54918a289da6f18762996eceb19ca8
+      size: 2543
+    - path: reports/figures
+      hash: md5
+      md5: 62cb1d79063009c19e161f86a374a64e.dir
+      size: 143417
+      nfiles: 3

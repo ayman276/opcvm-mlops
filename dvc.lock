@@ -134,3 +134,50 @@ stages:
       hash: md5
       md5: 8364dd56c97a43f000aa7417a9f17521
       size: 693
+  compare:
+    cmd: python src/compare_models.py
+    deps:
+    - path: data/processed/flux.csv
+      hash: md5
+      md5: 0deb7f659bf3007ca74c7e6a934f8181
+      size: 38462
+    - path: reports/registry_decision.json
+      hash: md5
+      md5: 8364dd56c97a43f000aa7417a9f17521
+      size: 693
+    - path: src/compare_models.py
+      hash: md5
+      md5: 06108eec89e4fad009fa0cb201f635f3
+      size: 6093
+    - path: src/features.py
+      hash: md5
+      md5: f531f01dee2d05d14f756521624e2cef
+      size: 2490
+    - path: src/prep.py
+      hash: md5
+      md5: a8570f5120db9823a39e65a2a1d7ee04
+      size: 1196
+    params:
+      params.yaml:
+        comparaison:
+          tolerance_score_pct: 5
+          tolerance_autres_pct: 10
+          n_appels_latence: 200
+          explicabilite:
+            mediane: 1
+            ridge: 2
+            flaml: 3
+        data:
+          flux: data/processed/flux.csv
+          max_jours_periode_lag: 11
+        registry:
+          nom_modele: opcvm-flux-collecte
+        seed: 42
+        split:
+          val_semaines: 8
+          test_semaines: 8
+    outs:
+    - path: reports/comparison.json
+      hash: md5
+      md5: 55af61277ec463e2e6042f0ddb07356d
+      size: 919

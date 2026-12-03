@@ -1,0 +1,31 @@
+{
+  "reference_naive_test_mae_pct": 4.6625019321526615,
+  "production": {
+    "modele": "mediane",
+    "version": 4,
+    "test_mae_pct": 2.8952360189115454,
+    "test_mae_mds_mad": 2.74126191797675,
+    "latence_mediane_ms": 0.7489500567317009,
+    "latence_p95_ms": 1.1809900286607442,
+    "taille_ko": 6.14453125,
+    "explicabilite_rang": 1
+  },
+  "staging": {
+    "modele": "flaml",
+    "version": 6,
+    "test_mae_pct": 2.7936533059562154,
+    "test_mae_mds_mad": 2.5702103723730727,
+    "latence_mediane_ms": 6.4055499387905,
+    "latence_p95_ms": 15.549304964952169,
+    "taille_ko": 13.353515625,
+    "explicabilite_rang": 3
+  },
+  "vainqueurs": {
+    "score": "égalité",
+    "latence": "production",
+    "taille": "production",
+    "explicabilite": "production"
+  },
+  "verdict": "GARDER la production",
+  "raison": "le staging ne gagne pas sur le score au-delà de la tolérance"
+}

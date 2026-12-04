@@ -1,0 +1,4 @@
+# Le contexte de build ne doit contenir que ce que le Dockerfile copie (model_export/)
+*
+!model_export/
+!model_export/**

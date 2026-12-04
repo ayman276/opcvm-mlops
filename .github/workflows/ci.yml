@@ -1,0 +1,29 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  verifications:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.10"      # la même version que celle qui a entraîné le modèle
+          cache: pip
+
+      - name: Installer les dépendances
+        run: pip install -r requirements.txt
+
+      - name: Tous les scripts se compilent
+        run: python -m compileall -q src tests
+
+      - name: Tests (variables sans fuite, paramètres)
+        run: pytest -q
+
+      - name: Le pipeline DVC est cohérent
+        run: dvc dag
